@@ -1,2 +1,2 @@
 # Individuell-uppgift-f-rklaring-f-r-ny-student
-Hej och välkommen till min sida
+Hej och välkommen till min sida! Här förklarar jag vad jag har lärt mig och vill dela min kunskap till nya studenter som går i kursen interaktiva användargränsnitt.
