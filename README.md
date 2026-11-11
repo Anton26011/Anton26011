@@ -16,7 +16,7 @@ Visual Studio Code (VS Code) är en kodredigerare för HTML, CSS och andra progr
 ## Markdown .md
 Markdown används för att formatera text i README.md.
 
-Rubrik:
+Rubrik: 
 ### "Exempel"
 Punktlista:
 - Punkt 1
