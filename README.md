@@ -13,13 +13,14 @@ Visual Studio Code (VS Code) är en kodredigerare för HTML, CSS och andra progr
 ### Snabbt tips
 - `git add .`Om man har gjort ändringar på flera filer i samma mapp
 
-## Markdown
+## Markdown .md
 Markdown används för att formatera text i README.md.
 Rubrik:
 ### "Exempel"
 Punktlista
 - Punkt 1
 - Punkt 2
+
 Fetstil: __Fet text__
 
 Kursiv: _Kursiv text_
