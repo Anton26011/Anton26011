@@ -14,3 +14,6 @@ För att skicka ut sitt arbete ska man först och främst spara (Mac)
 - `git add <filnamn>`
 - `git commit -m "kort förklaring vad man har ändrat på"`
 - `git push`
+
+### Snabbt tips
+- `git add .`Om man har gjort ändringar på flera filer i samma mapp
