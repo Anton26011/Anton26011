@@ -8,8 +8,7 @@ Med hjälp av visual studio kod kan man också lätt koppla sitt arbete lokalt s
 
 Under veckan som man kommer att hålla på med visual code studio kan man bland annat lära sig om hur man överför någotning man har gjort på sin dator och skicka ut sitt arbete till en sammlingsplats för att visa men personer kan även contribuera och förbättra med sina egna förslag.
 
-## Skicka sitt arbtete
-För att skicka ut sitt arbete ska man först och främst spara (Mac)
+## Spara sitt arbete
 - 'commando' + s
 - `git add <filnamn>`
 - `git commit -m "kort förklaring vad man har ändrat på"`
