@@ -7,3 +7,5 @@ Visual studio code eller vscode är en väldigt bra mjukvara om man vill hålla 
 Med hjälp av visual studio kod kan man också lätt koppla sitt arbete lokalt som är genom Git och publicera det internationellt till världen genom GitHub.
 
 Under veckan som man kommer att hålla på med visual code studio kan man bland annat lära sig om hur man överför någotning man har gjort på sin dator och skicka ut sitt arbete till en sammlingsplats för att visa men personer kan även contribuera och förbättra med sina egna förslag.
+
+Det jag lärde mig vilket är väldigt viktigt var hur man skulle spara sin text och skicka ut det till sin så kallade 'Hub'.
