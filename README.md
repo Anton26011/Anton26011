@@ -11,6 +11,6 @@ Under veckan som man kommer att hålla på med visual code studio kan man bland 
 ## Skicka sitt arbtete
 För att skicka ut sitt arbete ska man först och främst spara (Mac)
 - 'commando' + s
-- git add `<filnamn>`
-- git commit -m "vad man har ändrat på"
-- git push
+- `git add <filnamn>`
+- `git commit -m "vad man har ändrat på"`
+- `git push`
